@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="index.php" method="POST" enctype="multipart/form-data"> 
+        <label for="username">username :</label>
+        <input type="text" id="username" placeholder="username"minlenght="8" maxlength="15" required>
+        <input type="submit">
+        <input type="reset">
+            <br>
+            <br>
+        <label for="password">password :</label> 
+        <!-- make sure your "for" and "id" is same -->
+        <input type="password" id="password" placeholder="password" minlength="8" maxlength="15" required>    
+        <input type="submit"> 
+        <input type="reset">
+             <br>
+             <br>
+        <label for="email">Email :</label>
+        <input type="email" id="email" minlength="10" maxlength="20" placeholder="abc@gmail.com" required>
+        <input type="submit">
+        <input type="reset">
+             <br>
+             <br
+         <label for="telephone">Your number :</label>
+         <input type="tel" id="telephone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" minlength="10" maxlength="10" placeholder="90xxxxxxxxx" required>
+           <input type="submit">
+         <input type="reset">
+         <br>
+         <br>
+         <label for="datebirth">DOB :</label>
+         <input type="date" id="datebirth" required>
+         <input type="submit">
+         <input type="reset">
+         <br>
+         <br>
+          <label for="quantity">Quantity :</label>
+          <input type="number" id="quantity" min="0" max="100" value="1" required>
+         <input type="submit">
+         <input type="reset">
+         <br>
+         <br> 
+         <label for="title">title :</label> 
+
+         <label for="Mr.">Mr :</label> 
+         <input type="radio" id="Mr." name="title" value="Mr">
+
+
+         <label for="Ms">Ms :</label>
+         <input type="radio" id="Ms." name="title" value="Ms">
+
+         <label for="Dr">Dr.</label>
+         <input type="radio" id="Dr" name="title" value="Dr">  
+
+         <input type="submit">
+         <input type="reset">
+
+         <br>
+         <br>
+         <label for="pay">payment :</label>
+         <select id="pay">
+          <option value="gpay">gpay</option>
+          <option value="card">card</option>
+          <option value="emi">emi</option>
+         </select>
+         
+         <br>
+         <br>
+         <label for="sub">subsrcibe </label>
+         <input type="checkbox" id="sub">
+         <input type="submit">
+         <input type="reset">
+          <br>
+         <br>
+         <label for="comment">comment</label>
+         <textarea  id="comment" placeholder="comment your thoughts" rows="5" cols="10"></textarea>
+         <br>
+         <br>
+         <label for="file">file:</label>
+        <input id="file" type="file" accept="image/png,image/jpeg">
+        
+        
+        
+
+        
+        
+
+
+
+
+    </form>
+    
+</body>
+</html>
